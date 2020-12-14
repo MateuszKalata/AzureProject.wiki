@@ -28,7 +28,7 @@ Zbiór treningoy wygląda następująco:
 W jaki sposób przełożyć to na nasz problem? U nas problem nie jest bianarny.
 
 # Użycie
-Możemy zaimportować simple-elmo, z przetronowanymi modelami nauczonymi na różnych korpusach ([https://pypi.org/project/simple-elmo/](tutaj))
+Możemy zaimportować simple-elmo, z przetronowanymi modelami nauczonymi na różnych korpusach ([https://pypi.org/project/simple-elmo/](https://pypi.org/project/simple-elmo/))
 Dobre jest pytanie jak postały te modele, bo być może chcielibyśmy powtórzyć ten proces uczenia, ale na korpusie wikipedii (chyba nie ma na liście). Ogółem jest tam 6 modułów nauczónych dla języka polskiego.
 Wszystkie są bez lematyzacji, co rzeczywiście może być osobnym problemem dla języka polskiego.
 
