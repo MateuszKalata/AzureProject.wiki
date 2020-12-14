@@ -47,7 +47,7 @@ Repo gdzie opisywne jest trenowanie: [https://github.com/ltgoslo/simple_elmo_tra
 > `$OUT` is a directory where the TensorFlow checkpoints will be saved.
 
 
-Nie bardzo wiem jak co roprezentruje plik $VOCAB.
+Nie bardzo wiem jak co roprezentruje plik $VOCAB. Tzn jaki powinniśmy stworzyć dla nas.
 
 ***
 
