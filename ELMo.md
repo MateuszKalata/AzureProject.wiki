@@ -1,7 +1,11 @@
 
 ![Elmo](https://cdn.analyticsvidhya.com/wp-content/uploads/2019/03/elmo-2078481_1280-300x200.jpg)
 
-Tradycyjne podejście jak word2vec czy GLoVe przypisuje wyrazowi wektor. Czyli każde słowo ma odpowiadający mu wektor. ELMo uwzględniany jest kontekst słowa. A więc słowo zawiera wiele wektorów które zależą od kontekstu
+***
+
+Tradycyjne podejście jak word2vec czy GLoVe przypisuje wyrazowi wektor. Czyli każde słowo ma odpowiadający mu wektor.
+
+ELMo uwzględnia kontekst słowa. A więc słowo zawiera wiele wektorów które zależą od kontekstu.
 
 
 Źródła:
