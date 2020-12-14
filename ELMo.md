@@ -28,7 +28,9 @@ Zbiór treningoy wygląda następująco:
 W jaki sposób przełożyć to na nasz problem? U nas problem nie jest bianarny.
 
 Źródła:
+
 [https://www.analyticsvidhya.com/blog/2019/03/learn-to-use-elmo-to-extract-features-from-text/](https://www.analyticsvidhya.com/blog/2019/03/learn-to-use-elmo-to-extract-features-from-text/)
 
 Inne linki:
+
 [https://towardsdatascience.com/how-to-rank-text-content-by-semantic-similarity-4d2419a84c32](https://towardsdatascience.com/how-to-rank-text-content-by-semantic-similarity-4d2419a84c32)
