@@ -33,6 +33,8 @@ Możemy zaimportować simple-elmo, z przetronowanymi modelami nauczonymi na ró�
 Dobre jest pytanie jak postały te modele, bo być może chcielibyśmy powtórzyć ten proces uczenia, ale na korpusie wikipedii (chyba nie ma na liście). Ogółem jest tam 6 modułów nauczónych dla języka polskiego.
 Wszystkie są bez lematyzacji, co rzeczywiście może być osobnym problemem dla języka polskiego.
 
+***
+
 
 Źródła:
 
