@@ -34,7 +34,11 @@ Dobre jest pytanie jak postały te modele, bo być może chcielibyśmy powtórzy
 Wszystkie są bez lematyzacji, co rzeczywiście może być osobnym problemem dla języka polskiego.
 
 ***
+# Trening 
 
+Repo gdzie opisywne jest trenowanie: [https://github.com/ltgoslo/simple_elmo_training](https://github.com/ltgoslo/simple_elmo_training)
+
+***
 
 Źródła:
 
