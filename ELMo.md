@@ -26,5 +26,6 @@ Zbiór treningoy wygląda następująco:
 | 13 | 1     | Contemplating giving in to the iPhone bandwagon simply because #Cellcom has no new Androids #depressing #IDontWantTo                                                                                                                                                |
 
 W jaki sposób przełożyć to na nasz problem? U nas problem nie jest bianarny.
+
 Źródła:
 [https://www.analyticsvidhya.com/blog/2019/03/learn-to-use-elmo-to-extract-features-from-text/](https://www.analyticsvidhya.com/blog/2019/03/learn-to-use-elmo-to-extract-features-from-text/)
